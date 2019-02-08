@@ -1,0 +1,1 @@
+algorithm_incheon/김주성/1966.cpp 
