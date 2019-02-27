@@ -1,1 +1,0 @@
-https://github.com/leeeunkyu/algorithm_incheon/commit/091d6433355a3a2a754d3b43df738b778acaee54
